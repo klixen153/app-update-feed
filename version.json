@@ -1,0 +1,12 @@
+{
+  "version": "4.3.20",
+  "studio_version": "3.0.20",
+  "title": "OHK Studio v3.0.20",
+  "notes": "13.12.2026 (2) — Kurgu ekranında tarak çizgisi\n\nMüşteri: \"kurgu ekranında öyle çizgisel oluyor\".\n- Kurgu sekmesindeki canlı önizleme artık geçmeli (interlaced) kaynaktan gelen kareyi ham haliyle göstermiyor;\n  her karede otomatik tarak tespiti yapılıp (varsa) tek alan alınıp yumuşatılıyor, ilerlemeli karelere dokunulmuyor.\n  Aynı düzeltme \"SS\" (ekran görüntüsü) yakalamaya da uygulandı. Kurgu ekranı artık maç videosuyla birebir görünüyor.",
+  "download_url": "https://github.com/klixen153/app-update-feed/releases/download/v3.0.20/OHK_Studio_v3.0.20_Setup.exe",
+  "sha256": "e5bc1b0b425ff0238510bea36a8042931593d50abedd22383099d363c770adca",
+  "size": 498966825,
+  "is_critical": false,
+  "published_at": "2026-12-13T10:49:53Z",
+  "sig": "56901c830d793d89c1c5204b7f75c1b7ddeca4376a069bd9c80ae8272def27b65b23446bc8b90729899a611c51d49d0faad9c1eb665784d5193fa2d433ad0907"
+}
