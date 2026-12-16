@@ -1,12 +1,12 @@
 {
-  "version": "4.3.20",
-  "studio_version": "3.0.20",
-  "title": "OHK Studio v3.0.20",
-  "notes": "13.12.2026 (2) — Kurgu ekranında tarak çizgisi\n\nMüşteri: \"kurgu ekranında öyle çizgisel oluyor\".\n- Kurgu sekmesindeki canlı önizleme artık geçmeli (interlaced) kaynaktan gelen kareyi ham haliyle göstermiyor;\n  her karede otomatik tarak tespiti yapılıp (varsa) tek alan alınıp yumuşatılıyor, ilerlemeli karelere dokunulmuyor.\n  Aynı düzeltme \"SS\" (ekran görüntüsü) yakalamaya da uygulandı. Kurgu ekranı artık maç videosuyla birebir görünüyor.",
-  "download_url": "https://github.com/klixen153/app-update-feed/releases/download/v3.0.20/OHK_Studio_v3.0.20_Setup.exe",
-  "sha256": "e5bc1b0b425ff0238510bea36a8042931593d50abedd22383099d363c770adca",
-  "size": 498966825,
+  "version": "4.3.22",
+  "studio_version": "3.0.22",
+  "title": "OHK Studio v3.0.22",
+  "notes": "Bu sürümde neler değişti?\n\nBİLGİSAYARI DAHA AZ YORAR\n• Aynı oyuncunun klipleri artık iki kez aynı anda hesaplanmaz.\n• Bellek azsa işler sıraya girer. Program comp sırasında kapandıysa \"Bilgisayarı yorma\" sonraki açılışta kendiliğinden açılır.\n\nÇIKTI EKRANI\n• Kalan süre bilgisayarınızın gerçek hızına göre hesaplanır.\n• Hangi adımda olunduğu ve oyuncuda geçen süre ekranda akar.\n\nKLİPLER\n• Gol ve asistlerde tekrarın bütün açıları alınır, yarım kalmaz.\n• Golün öncesi (frikik hazırlığı, hücum) klibe girer.\n• Klipler topa dokunulduğu anda kesilmez, öncesi ve sonrası uzadı.\n• Maç bittikten sonra gösterilen pozisyon ve gol tekrarları alınır.\n• Siyah, donuk ve oyuncunun görünmediği boş klipler comp'a girmez.\n\nProgram yine de kapanırsa ya da bilgisayar yeniden başlarsa, kullanıcı klasörünüzdeki OHK_Oto_Comper_log.txt dosyasını bize gönderin.",
+  "download_url": "https://github.com/klixen153/app-update-feed/releases/download/v3.0.22/OHK_Studio_v3.0.22_Setup.exe",
+  "sha256": "878738f5863253b769fb6d9784dedb4f06a680d6164cc10b9d7e4269705e21de",
+  "size": 498999803,
   "is_critical": false,
-  "published_at": "2026-12-13T10:49:53Z",
-  "sig": "56901c830d793d89c1c5204b7f75c1b7ddeca4376a069bd9c80ae8272def27b65b23446bc8b90729899a611c51d49d0faad9c1eb665784d5193fa2d433ad0907"
+  "published_at": "2026-12-16T09:38:02Z",
+  "sig": "9c1e92d40d38b90e1e40c60bd41bc7bd52d1125c76ca44916e0b9361f624cdc15e9260b5164b988b62d5b6545127c80074a1108d7d208efa2d99b26f201bea0f"
 }
